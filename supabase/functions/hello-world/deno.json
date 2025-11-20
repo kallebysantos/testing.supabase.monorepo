@@ -1,0 +1,5 @@
+{
+  "imports": {
+    "@supabase-monorepo/shared/": "../../../packages/shared/"
+  }
+}

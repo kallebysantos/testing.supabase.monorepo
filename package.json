@@ -1,0 +1,9 @@
+{
+  "name": "@supabase-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:web": "pnpm --filter @supabase-monorepo/web-nextjs dev"
+  },
+  "packageManager": "pnpm@10.19.0"
+}
